@@ -1,0 +1,7 @@
+rows=4 families={'currency': 1, 'standardized': 1, 'pct_points': 1, 'proportion': 1} -> /home/hatch/workspace/competitions/ai-social-science-prediction-league/tests/../evidence/demo_submission.csv
+validator OK rows= 4
+ours_prior: convolved_log_score=-0.0704 (lower=better)
+naive_zero_narrow_sd0.05: convolved_log_score=1.6711 (lower=better)
+naive_zero_wide_sd0.50: convolved_log_score=0.3252 (lower=better)
+oracle_mean0.056_sd0.20: convolved_log_score=-0.1695 (lower=better)
+ALL TESTS PASSED

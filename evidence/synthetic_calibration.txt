@@ -1,0 +1,5 @@
+Synthetic only (seed=42, N=4000, standardized effects). Lower=better.
+ours_prior: -0.0704
+naive_zero_narrow_sd0.05: 1.6711
+naive_zero_wide_sd0.50: 0.3252
+oracle_mean0.056_sd0.20: -0.1695
